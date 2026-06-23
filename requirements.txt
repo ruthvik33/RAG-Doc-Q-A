@@ -1,0 +1,12 @@
+langchain
+python-dotenv
+langchain-community
+pypdf
+langchain-text-splitters
+langchain-openai
+faiss-cpu
+langchain-groq
+langchain-core
+
+
+
